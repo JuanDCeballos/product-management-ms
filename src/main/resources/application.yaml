@@ -1,0 +1,16 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: product-management
+adapters:
+  r2dbc:
+    host: localhost
+    port: 5432
+    database: product_management
+    schema: public
+    username: postgres
+    password: 1234
+logging:
+  level:
+    root: INFO
